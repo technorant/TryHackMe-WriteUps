@@ -1,0 +1,8 @@
+{
+  "title": "Pickle Rick",
+  "platform": "TryHackMe",
+  "roomUrl": "https://tryhackme.com/room/picklerick",
+  "category": "Web / Privilege Escalation",
+  "status": "Documented",
+  "readme": "README.md"
+}
