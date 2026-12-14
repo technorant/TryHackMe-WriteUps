@@ -3,6 +3,6 @@
   "platform": "TryHackMe",
   "roomUrl": "https://tryhackme.com/room/breakoutthecage1/",
   "category": "Enumeration / Privilege Escalation",
-  "status": "Completed",
+  "status": "Documented",
   "readme": "README.md"
 }

@@ -4,7 +4,7 @@
 
 **Category:** Enumeration / Privilege Escalation
 
-**Status:** Completed
+**Status:** Documented
 
 ![Break Out The Cage room banner and introduction on TryHackMe](./images/01-room-intro.png)
 
