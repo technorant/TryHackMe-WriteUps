@@ -3,6 +3,6 @@
   "platform": "TryHackMe",
   "roomUrl": "https://tryhackme.com/room/overpass",
   "category": "Web security / Linux privilege escalation",
-  "status": "Completed",
+  "status": "Documented",
   "readme": "README.md"
 }
