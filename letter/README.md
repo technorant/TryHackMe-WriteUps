@@ -96,7 +96,7 @@ Under the second-class silver medal, the roster lists **Yves-Marie Gourlaouen**,
 | --- | --- |
 | Postal code of the delivery address | `29760` |
 | Édouard’s great-grandfather | Yves-Marie Gourlaouen, aged 15 |
-| Flag | `THM{Yves-Marie_Gourlaouen_15}` |
+| Flag | `THM{…}` |
 
 The flag format comes from RedWarrior’s report. [Letter walkthrough](https://github.com/Red-Warrior-hkg/Tryhackme-Writeups/blob/main/letter/Letter_CTF_Report.pdf)
 

@@ -27,7 +27,7 @@ Each room has a walkthrough with the commands, evidence, and supporting resource
 | Bounty Hacker | Enumeration / Linux Privilege Escalation | Documented | [Bounty Hacker write-up](./cowboyhacker/README.md) |
 | Break Out The Cage | Enumeration / Privilege Escalation | Documented | [Break Out The Cage write-up](./BreakOutTheCage/README.md) |
 | Brute It | Enumeration / Password Cracking | Documented | [Brute It write-up](./bruteit/README.md) |
-| Corridor | Web security / Access control | Completed | [Corridor write-up](./corridor/README.md) |
+| Corridor | Web security / Access control | Documented | [Corridor write-up](./corridor/README.md) |
 | Crack the Hash Level 2 | Cryptography / Password Cracking | Documented | [Crack the Hash Level 2 write-up](./crash%20the%20hash2/README.md) |
 | CyberHeroes | Web security / Authentication | Documented | [CyberHeroes write-up](./cyberheroes/README.md) |
 | Dreaming | Web application security / Linux permissions | Documented | [Dreaming write-up](./dreaming/README.md) |
@@ -35,7 +35,7 @@ Each room has a walkthrough with the commands, evidence, and supporting resource
 | Letter | Open-source intelligence (OSINT) | Documented | [Letter write-up](./letter/README.md) |
 | OhSINT | Open-source intelligence (OSINT) | Documented | [OhSINT write-up](./ohsint/README.md) |
 | Open House | Open-source intelligence (OSINT) | Documented | [Open House write-up](./open%20house/README.md) |
-| Overpass | Web security / Linux privilege escalation | Completed | [Overpass write-up](./Overpass/README.md) |
+| Overpass | Web security / Linux privilege escalation | Documented | [Overpass write-up](./Overpass/README.md) |
 | Room 404 | Web | Documented | [Room 404 write-up](./room%20404/README.md) |
 | Simple CTF | Linux / Web Application Security | Documented | [Simple CTF write-up](./Simple%20Ctf/README.md) |
 | The Brochure | Open-source intelligence (OSINT) | Documented | [The Brochure write-up](./The%20bronchure/README.md) |
