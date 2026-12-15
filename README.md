@@ -33,6 +33,7 @@ Each room has a walkthrough with the commands, evidence, and supporting resource
 | Dreaming | Web application security / Linux permissions | Documented | [Dreaming write-up](./dreaming/README.md) |
 | Ice | Windows / Network Service Security | Documented | [Ice write-up](./Ice/README.md) |
 | Letter | Open-source intelligence (OSINT) | Documented | [Letter write-up](./letter/README.md) |
+| Lian\_Yu | Enumeration / Steganography / Privilege Escalation | Documented | [Lian\_Yu write-up](./LianYu/README.md) |
 | OhSINT | Open-source intelligence (OSINT) | Documented | [OhSINT write-up](./ohsint/README.md) |
 | Open House | Open-source intelligence (OSINT) | Documented | [Open House write-up](./open%20house/README.md) |
 | Overpass | Web security / Linux privilege escalation | Documented | [Overpass write-up](./Overpass/README.md) |
