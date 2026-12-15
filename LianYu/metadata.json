@@ -1,0 +1,8 @@
+{
+  "title": "Lian_Yu",
+  "platform": "TryHackMe",
+  "roomUrl": "https://tryhackme.com/room/lianyu",
+  "category": "Enumeration / Steganography / Privilege Escalation",
+  "status": "Documented",
+  "readme": "README.md"
+}
