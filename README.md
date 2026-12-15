@@ -36,6 +36,7 @@ Each room has a walkthrough with the commands, evidence, and supporting resource
 | OhSINT | Open-source intelligence (OSINT) | Documented | [OhSINT write-up](./ohsint/README.md) |
 | Open House | Open-source intelligence (OSINT) | Documented | [Open House write-up](./open%20house/README.md) |
 | Overpass | Web security / Linux privilege escalation | Documented | [Overpass write-up](./Overpass/README.md) |
+| Pickle Rick | Web / Privilege Escalation | Documented | [Pickle Rick write-up](./PickleRick/README.md) |
 | Room 404 | Web | Documented | [Room 404 write-up](./room%20404/README.md) |
 | Simple CTF | Linux / Web Application Security | Documented | [Simple CTF write-up](./Simple%20Ctf/README.md) |
 | The Brochure | Open-source intelligence (OSINT) | Documented | [The Brochure write-up](./The%20bronchure/README.md) |
