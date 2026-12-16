@@ -27,6 +27,7 @@ Each room has a walkthrough with the commands, evidence, and supporting resource
 | Bounty Hacker | Enumeration / Linux Privilege Escalation | Documented | [Bounty Hacker write-up](./cowboyhacker/README.md) |
 | Break Out The Cage | Enumeration / Privilege Escalation | Documented | [Break Out The Cage write-up](./BreakOutTheCage/README.md) |
 | Brute It | Enumeration / Password Cracking | Documented | [Brute It write-up](./bruteit/README.md) |
+| c4ptur3-th3-fl4g | Cryptography / Steganography / Forensics | Documented | [c4ptur3-th3-fl4g write-up](./C4ptur3Th3Fl4g/README.md) |
 | Corridor | Web security / Access control | Documented | [Corridor write-up](./corridor/README.md) |
 | Crack the Hash Level 2 | Cryptography / Password Cracking | Documented | [Crack the Hash Level 2 write-up](./crash%20the%20hash2/README.md) |
 | CyberHeroes | Web security / Authentication | Documented | [CyberHeroes write-up](./cyberheroes/README.md) |
