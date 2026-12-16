@@ -1,0 +1,8 @@
+{
+  "title": "Mr Robot CTF",
+  "platform": "TryHackMe",
+  "roomUrl": "https://tryhackme.com/room/mrrobot",
+  "category": "Web / WordPress / Privilege Escalation",
+  "status": "Documented",
+  "readme": "README.md"
+}
